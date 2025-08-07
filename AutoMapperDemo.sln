@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoMapperDemo", "AutoMapperDemo\AutoMapperDemo.csproj", "{A9F55533-D291-4516-ADC9-280E3CA477B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SourceGenerator", "SourceGenerator\SourceGenerator.csproj", "{C2053FFE-66E2-4BA1-894D-D74548379F37}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9F55533-D291-4516-ADC9-280E3CA477B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9F55533-D291-4516-ADC9-280E3CA477B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9F55533-D291-4516-ADC9-280E3CA477B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9F55533-D291-4516-ADC9-280E3CA477B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2053FFE-66E2-4BA1-894D-D74548379F37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2053FFE-66E2-4BA1-894D-D74548379F37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2053FFE-66E2-4BA1-894D-D74548379F37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2053FFE-66E2-4BA1-894D-D74548379F37}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ABABCD9E-9998-4BFC-BC9C-0366EB6D1147}
+	EndGlobalSection
+EndGlobal
